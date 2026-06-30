@@ -36657,5 +36657,12 @@
     "author": "Jie Huang",
     "description": "Local-first active recall, AI critique, transfer practice, and learning session workflows. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "michael-uplive021/learning-practice-coevolution"
+  },
+  {
+    "id": "table-of-content",
+    "name": "Table of Content",
+    "author": "secum3r",
+    "description": "Inserts a clickable table of contents at the top of the note, with a configurable maximum heading depth.",
+    "repo": "secum3r/table-of-content"
   }
 ]
